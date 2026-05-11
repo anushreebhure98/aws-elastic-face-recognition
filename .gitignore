@@ -1,0 +1,7 @@
+credentials/
+*.pem
+credentials.txt
+*.csv
+__pycache__/
+*.pyc
+.env
